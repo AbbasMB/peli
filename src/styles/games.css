@@ -1,0 +1,66 @@
+/* EKSAMEN: Q2, Q11, Q12 (CSS Grid) */
+
+.games-container {
+  padding: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  background: #ffffff;
+  min-height: 100vh;
+}
+
+.games-container h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #5FB878;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+  padding: 1rem;
+}
+
+.game-card {
+  background: rgba(248, 249, 250, 0.6);
+  border-radius: 12px;
+  padding: 1.5rem;
+  cursor: pointer;
+  border: 2px solid #ddd;
+  transition: all 0.3s ease;
+}
+
+.game-card:hover {
+  border-color: #FFD93D;
+  transform: scale(1.05);
+}
+
+.game-card h3 {
+  color: #5FB878;
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.game-card p {
+  color: #5FB878;
+  margin: 0.5rem 0;
+  font-weight: 600;
+}
+
+.loading {
+  text-align: center;
+  font-size: 2rem;
+  margin-top: 4rem;
+  color: #5FB878;
+}
+
+.no-games-message {
+  text-align: center;
+  color: #5FB878;
+  font-size: 1.2rem;
+  margin-top: 2rem;
+  font-weight: 600;
+}
